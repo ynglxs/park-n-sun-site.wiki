@@ -2,6 +2,16 @@
 
 Une section par choix structurant, la plus récente en haut.
 
+## 2026-10-29 : Arbitrages de design sur les maquettes
+- **A, îlots encre sombres :** gardés. Ce sont 3 accents ponctuels dans une page claire,
+  pas l'esthétique « tout en noir » que l'interdit visait (Codex l'avait signalé).
+- **C, photo d'accueil avec graffiti (IMG_9630) :** gardée. C'est le vrai lieu, et
+  c'est la photo de l'ancien site.
+- **C, fond bouleau + Literata :** gardé. L'acier bleui, le titrage étroit et la
+  grammaire du plan d'atelier lui donnent sa propre identité.
+- **Captures des PR :** publiées sur la branche orpheline `docs/captures` (à ne pas
+  merger), car `screenshots/` est ignoré par Git.
+
 ## 2026-10-29 : Les 3 directions des maquettes (STOP 1 validé)
 - **Contexte :** 3 maquettes à faire, d'ambition croissante, pour que l'association choisisse.
 - **Options retenues** (détail dans `docs/directions.md`) :
