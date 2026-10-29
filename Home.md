@@ -19,6 +19,26 @@ Nouveau site du skatepark couvert Park N' Sun (La Chaux-de-Fonds). Repo :
 5. ~~Les 3 maquettes~~
 6. Synthèse (STOP 2 : choix de l'association), en cours
 
+## Synthèse des maquettes (STOP 2)
+
+Détail : `docs/synthese-maquettes.md` (PR #9). Maquettes : http://192.168.1.70:3000/
+
+| | A : Le damier | B : L'allumage | C : L'atelier |
+|---|---|---|---|
+| Concept | Clair comme le plan en damier | La page se réchauffe : l'histoire du nom | Planches d'atelier, bowl en 3D |
+| Identité | Logo actuel | Logo actuel retravaillé | Nouvelle |
+| Force | La plus lisible (parents, Ville) | Raconte le nom, la plus légère sur l'accueil | L'identité et l'hommage au bowl les plus forts |
+| Risque | Peut paraître sage | Scroll à tester sur vrai téléphone | Nouveau logo, 3D lourde, dimensions du bowl manquantes |
+| Poids accueil (390 px) | 243 Ko | 222 Ko | 290 Ko |
+| Effort vrai site | Faible | Moyen | Élevé |
+
+**Recommandation :** B comme direction principale, avec la structure de A pour les pages
+pratiques et le bowl 3D de C pour l'hommage (sans le nouveau logo de C).
+
+**Structure proposée :** Astro statique, i18n FR/EN/DE natif, îlots à la demande
+(état d'ouverture, menu, récit, bowl 3D), horaires et contacts en JSON, pages et events
+en Markdown, mis à jour par Léo seul.
+
 ## Prévisualiser
 - Maquettes : http://192.168.1.70:3000/ (A, B, C ; réseau local ou Tailscale)
 - Captures : `npm run screenshots -- <url>` → dossier `screenshots/` (non versionné)
