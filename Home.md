@@ -3,19 +3,19 @@
 Nouveau site du skatepark couvert Park N' Sun (La Chaux-de-Fonds). Repo :
 [park-n-sun-site](https://github.com/ynglxs/park-n-sun-site).
 
-**Phase en cours :** Phase 1, maquettes (étape 0, mise en place du repo, PR `ci/setup`)
+**Phase en cours :** Phase 1, maquettes (étape 4 : les 3 maquettes)
 
 ## État actuel
-- Outils en place sur la branche `ci/setup` : lint (html-validate, stylelint, eslint,
-  prettier), tests Vitest, CI GitHub Actions, captures Playwright (`npm run screenshots`).
-- En cours en parallèle : inventaire du contenu de l'ancien site (branche `content/inventaire`).
+- Mergé : outillage (#1), inventaire et arborescence (#2, `v0.1-inventaire`), analyse
+  des skills (#3), 3 directions validées (#4, `v0.2-directions`).
+- Prochaine étape : les maquettes A, B et C, construites en parallèle.
 
 ## Prochaines étapes
-1. Mise en place du repo → en relecture (PR `ci/setup`)
-2. Inventaire du contenu de l'ancien site
-3. Analyse des skills frontend-design-pro
-4. Les 3 directions artistiques (STOP 1 : feu vert de Léo)
-5. Les 3 maquettes
+1. ~~Mise en place du repo~~
+2. ~~Inventaire du contenu~~
+3. ~~Analyse des skills frontend-design-pro~~
+4. ~~Les 3 directions artistiques (STOP 1)~~
+5. Les 3 maquettes (en cours)
 6. Synthèse (STOP 2 : choix de l'association)
 
 ## Prévisualiser
@@ -25,7 +25,9 @@ Nouveau site du skatepark couvert Park N' Sun (La Chaux-de-Fonds). Repo :
 ## En attente de Léo
 - Email/téléphone de porte-parole : placeholder `[EMAIL/TÉL de Léo]` conservé dans
   `CLAUDE.md` (repo public).
-- Après la première CI verte : lancer `protect-main.sh`.
+- Lancer `protect-main.sh` (la CI tourne depuis la PR #1).
+- Logo rouge (rouge/blanc, rouge/noir) ; photos ou dimensions du bowl.
+- Réponses aux questions de `content/arborescence.md`.
 
 ## Pages
 - [[Journal]]

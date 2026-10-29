@@ -2,6 +2,22 @@
 
 Une section par choix structurant, la plus récente en haut.
 
+## 2026-10-29 : Les 3 directions des maquettes (STOP 1 validé)
+- **Contexte :** 3 maquettes à faire, d'ambition croissante, pour que l'association choisisse.
+- **Options retenues** (détail dans `docs/directions.md`) :
+  - **A, Le damier** : clair comme le plan en damier de La Chaux-de-Fonds ; logo actuel,
+    papier, encre et rouge ; Archivo et Atkinson Hyperlegible Next.
+  - **B, L'allumage** : la page se réchauffe au scroll, du froid d'avant à la
+    lampe-soleil ; lettrage du logo retravaillé ; Bricolage Grotesque et Figtree.
+  - **C, L'atelier** : planches d'atelier et bowl en bois parcouru en 3D ; nouvelle
+    identité (bouleau, acier bleui, lampe au sodium) ; Big Shoulders Display, Literata,
+    Spline Sans Mono.
+- **Choix :** feu vert de Léo pour les 3 directions.
+- **Raison :** les 3 directions diffèrent sur 7 axes, et l'ambition suit l'idée locale
+  (clarté, récit, matière).
+- **En attente :** fichier du logo rouge (le rouge de A et B est provisoire), photos ou
+  dimensions du bowl.
+
 ## 2026-10-29 : Pack frontend-design-pro non versionné
 - **Contexte :** le pack fait 11 Mo et 638 fichiers (dépôt complet avec son propre
   `CLAUDE.md`, hooks et scripts).
