@@ -26,8 +26,8 @@ Détail : `docs/synthese-maquettes.md` (PR #9). Maquettes : http://192.168.1.70:
 | | A : Le damier | B : L'allumage | C : L'atelier |
 |---|---|---|---|
 | Concept | Clair comme le plan en damier | La page se réchauffe : l'histoire du nom | Planches d'atelier, bowl en 3D |
-| Identité | Logo actuel | Logo actuel retravaillé | Nouvelle |
-| Force | La plus lisible (parents, Ville) | Raconte le nom, la plus légère sur l'accueil | L'identité et l'hommage au bowl les plus forts |
+| Identité | Logo actuel | Logo actuel, nom en lettrage dans l'ouverture | Nouvelle |
+| Force | La plus lisible (parents, Ville) | Fait du nom toute l'expérience, la plus légère sur l'accueil | L'identité et l'hommage au bowl les plus forts |
 | Risque | Peut paraître sage | Scroll à tester sur vrai téléphone | Nouveau logo, 3D lourde, dimensions du bowl manquantes |
 | Poids accueil (390 px) | 243 Ko | 222 Ko | 290 Ko |
 | Effort vrai site | Faible | Moyen | Élevé |
